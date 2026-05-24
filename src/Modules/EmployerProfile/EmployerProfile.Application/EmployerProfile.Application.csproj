@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\JobSite.SharedKernel\JobSite.SharedKernel.csproj" />
+    <ProjectReference Include="..\EmployerProfile.Contracts\EmployerProfile.Contracts.csproj" />
+    <ProjectReference Include="..\EmployerProfile.Domain\EmployerProfile.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

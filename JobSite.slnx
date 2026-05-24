@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/JobSite.Api/JobSite.Api.csproj" />
+    <Project Path="src/JobSite.SharedKernel/JobSite.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/EmployerProfile/">
+    <Project Path="src/Modules/EmployerProfile/EmployerProfile.Application/EmployerProfile.Application.csproj" />
+    <Project Path="src/Modules/EmployerProfile/EmployerProfile.Contracts/EmployerProfile.Contracts.csproj" />
+    <Project Path="src/Modules/EmployerProfile/EmployerProfile.Domain/EmployerProfile.Domain.csproj" />
+    <Project Path="src/Modules/EmployerProfile/EmployerProfile.Infrastructure/EmployerProfile.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EmployerProfile.Application.Tests/EmployerProfile.Application.Tests.csproj" />
+    <Project Path="tests/EmployerProfile.Domain.Tests/EmployerProfile.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
